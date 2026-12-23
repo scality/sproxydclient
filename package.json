@@ -3,7 +3,7 @@
     "engines": {
         "node": ">=22"
     },
-    "version": "9.3.1",
+    "version": "9.3.2",
     "description": "sproxyd client",
     "main": "index.js",
     "scripts": {
@@ -21,7 +21,7 @@
     "dependencies": {
         "async": "^3.2.6",
         "httpagent": "github:scality/httpagent#1.1.1",
-        "werelogs": "scality/werelogs#8.2.5"
+        "werelogs": "scality/werelogs#semver:^8.3.0"
     },
     "devDependencies": {
         "@scality/eslint-config-scality": "scality/Guidelines#8.4.0",
